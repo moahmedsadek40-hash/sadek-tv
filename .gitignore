@@ -1,0 +1,14 @@
+# build output and working data — never commit these
+build/
+out/
+sadektv/build/
+sadektv/out/
+*.apk
+*.apk.idsig
+*.class
+test/classes/
+
+# signing material — a keystore must never enter a repository
+*.jks
+*.keystore
+*.p12
